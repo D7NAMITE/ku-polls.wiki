@@ -46,7 +46,9 @@ At the start of each iteration, the project pland and project requirements are r
 
 * Python programming language to implement the application.
 * Django web framework.
+* Unit Test to perform a functionality check
 * Github for source code repository, issue tracking, and automatic testing.
 * Github Wiki for project documents.
 * Github Project for backlog, task planning, and task boards iteration work management.
+* GitHub Actions to run an automated testing
 * `Pycharm` for coding.
