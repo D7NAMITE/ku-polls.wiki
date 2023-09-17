@@ -41,6 +41,12 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | The Application has a date range on which the poll is available for voting only during the set date. |
+|           | The user can navigate to the pages in the application. |
+|           | The application is encapsulated, the user cannot directly access the poll's details. |
+|           | Implement the automated testing into the application. |
+|     3     | The application has a functional authentication system that the user can log in and log out. |
+|           | The voting is restricted to be available to those who authenticated. Each user only gets 1 vote per poll which can be changed during the poll period.|
 
 ## Technology and Tools
 
