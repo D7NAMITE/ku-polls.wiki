@@ -51,5 +51,4 @@ These both have limitations or unwanted features.
 3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
 4. No responses or change to a response are allowed after a poll's end date.
 5. Poll questions are not visible before a poll's starting date.
-6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
+6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll.
