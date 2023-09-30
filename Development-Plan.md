@@ -47,6 +47,7 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Implement the automated testing into the application. |
 |     3     | The application has a functional authentication system that the user can log in and log out. |
 |           | The voting is restricted to be available to those who authenticated. Each user only gets 1 vote per poll which can be changed during the poll period.|
+|    4      | The app is ready to be installed and run by others for peer review. |
 
 ## Technology and Tools
 
